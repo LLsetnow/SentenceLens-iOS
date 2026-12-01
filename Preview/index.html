@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f7f8fb">
+  <title>句读 · 英语长难句拆解</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="parser.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="frame topbar-inner">
+      <a class="brand" href="#analysis" data-view="analysis" aria-label="句读首页">
+        <span class="brand-mark" data-icon="brand"></span>
+        <span>句读<strong>英语句子拆解</strong></span>
+      </a>
+      <nav class="desktop-nav" aria-label="主导航">
+        <button data-view="analysis">句子拆解</button>
+        <button data-view="library">例句库</button>
+        <button data-view="history">学习记录</button>
+        <button data-view="saved">收藏</button>
+      </nav>
+      <button class="primary new-button" data-action="input"><span data-icon="plus"></span>拆解新句</button>
+    </div>
+  </header>
+  <main class="frame" id="app" aria-busy="true"></main>
+  <nav class="mobile-nav" aria-label="主导航">
+    <button data-view="analysis"><span data-icon="layers"></span>拆解</button>
+    <button data-view="library"><span data-icon="book"></span>例句库</button>
+    <button data-view="history"><span data-icon="history"></span>学习记录</button>
+    <button data-view="saved"><span data-icon="bookmark"></span>收藏</button>
+  </nav>
+  <dialog id="input-dialog" aria-labelledby="input-title">
+    <form id="input-form">
+      <div class="dialog-heading"><h2 id="input-title">拆解新句</h2><button type="button" class="icon-button" data-action="close-input" aria-label="关闭"><span data-icon="x"></span></button></div>
+      <label for="sentence-input">输入一个英文陈述句</label>
+      <textarea id="sentence-input" maxlength="220" rows="4" placeholder="例如：She reads books in the library."></textarea>
+      <p class="field-help">本地规则支持部分常见简单句。复杂从句可在例句库练习。</p>
+      <p class="field-error" id="input-error" role="alert" hidden></p>
+      <div class="dialog-actions"><button type="button" class="secondary" data-action="try-example">填入示例</button><button class="primary" type="submit">开始拆解<span data-icon="arrow"></span></button></div>
+    </form>
+  </dialog>
+  <dialog id="detail-dialog" aria-labelledby="mobile-detail-title">
+    <div id="mobile-detail"></div>
+  </dialog>
+  <div id="status" class="toast" role="status" hidden></div>
+</body>
+</html>
