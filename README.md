@@ -2,6 +2,22 @@
 
 一款用中文讲解英语句子结构的 SwiftUI 应用。
 
+在线预览（支持 iPhone Safari「添加到主屏幕」）：https://llsetnow.github.io/SentenceLens-iOS/
+
+## 页面截图
+
+### 句子拆解与意群讲解
+
+![句子拆解与意群讲解](docs/screenshots/desktop-analysis.png)
+
+### 雅思阅读例句库
+
+![雅思阅读例句库](docs/screenshots/desktop-library.png)
+
+### 移动端视图（iPhone）
+
+<img src="docs/screenshots/mobile-analysis.png" alt="移动端句子拆解" width="320" />
+
 ## 在 iPhone 模拟器运行
 
 1. 在 macOS 上解压项目，用 Xcode 16 或更新版本打开 `SentenceLens.xcodeproj`。
